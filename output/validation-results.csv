@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,1,1,PASS,"Input: (0, 1, 1, 1); Result: 1"
+T02,Missing input,Rejected: Missing input,Rejected: Missing input,PASS,"Input: (0, 1, None, 1); Result: Rejected: Missing input"
+T03,Constraint violation,Rejected: Non-binary input,Rejected: Non-binary input,PASS,"Input: (0, 1, 2, 1); Result: Rejected: Non-binary input"
